@@ -11,6 +11,8 @@
 | lockSlides | boolean | false | Block the swiping |
 | initialSlide | number | 0 | Index number on initial carrousel |
 | mode | string | "horizontal" | Can you init carousel in 'horizontal' or 'vertical' mode |
+| threshold | number | 5 | for change the velocity when you are moving the slides |
+
 #### Example
 example to use input parameters to init carousel component with 30 angle.
 
