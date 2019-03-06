@@ -134,7 +134,7 @@ and you can call the `slideNext` function like `fooNextSlide`
 
 ### Style Carrousel
 You can set your style in your component without problems
-#### [Preview](https://embed.plnkr.co/kGuXVLQBhqAO4KHLuMFV/)
+#### [Preview](https://codesandbox.io/s/7m40w20koj)
 
 
 ### Extra funcionalities 
