@@ -27,7 +27,7 @@ example to use input parameters to init carousel component with 30 angle.
     <div class="item-carousel">f</div>
 </carousel-component>
 ```
-#### [Preview](https://embed.plnkr.co/oQzPhfdxzPZ4ejg2OYQr/)
+#### [Preview](https://codesandbox.io/s/219w71wmn)
 *if you want the carrousel more little, you can play with ``ratioScale`` and ``perspective`` parameter*
 
 ### Outputs (Events)
@@ -61,7 +61,7 @@ example to use output event when slideTransitionEnd.
 *note : use a function created in your component that where you want to receive the event*
 
 ```
-<carousel-component (onSlideChangeEnd)="slideChangeEndFn($event)" >
+<carousel-component (onSlideMoveEnd)="onSlideMoveEnd($event)" >
     <div class="item-carousel">a</div>
     <div class="item-carousel">b</div>
     <div class="item-carousel">c</div>
@@ -70,7 +70,7 @@ example to use output event when slideTransitionEnd.
     <div class="item-carousel">f</div>
 </carousel-component>
 ```
-#### [Preview](https://embed.plnkr.co/gVAvihaAcPyuzV2QTypp/)
+#### [Preview](https://codesandbox.io/s/3rq5k9kz76)
 
 ### Functions & Properties
 
@@ -130,7 +130,7 @@ export class fooComponent{
 ```
 and you can call the `slideNext` function like `fooNextSlide`
 
-#### [Preview](https://embed.plnkr.co/1TYQm9E8L3lTTIHmONVJ/)
+#### [Preview](https://codesandbox.io/s/j76xkmr885)
 
 ### Style Carrousel
 You can set your style in your component without problems
